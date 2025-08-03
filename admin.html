@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ผู้ดูแลระบบ - ขายของที่ระลึก 30 ปี สาขาวิชาวิทยาการคอมพิวเตอร์</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Sarabun:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        'sarabun': ['Sarabun', 'sans-serif'],
+                    },
+                    colors: {
+                        'mju-green': {
+                            50: '#f0fdf4',
+                            100: '#dcfce7',
+                            200: '#bbf7d0',
+                            300: '#86efac',
+                            400: '#4ade80',
+                            500: '#00BA32',
+                            600: '#00A02E',
+                            700: '#008A2A',
+                            800: '#166534',
+                            900: '#14532d',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="font-sarabun bg-gradient-to-br from-mju-green-500 via-mju-green-600 to-mju-green-700 min-h-screen">
+    <!-- Background Pattern -->
+    <div class="fixed inset-0 opacity-10 pointer-events-none">
+        <div class="absolute inset-0 bg-gradient-to-br from-white/20 via-transparent to-blue-500/10"></div>
+        <div class="absolute inset-0" style="background-image: radial-gradient(circle at 25% 25%, rgba(255,255,255,0.1) 0%, transparent 50%), radial-gradient(circle at 75% 75%, rgba(255,255,255,0.05) 0%, transparent 50%);"></div>
+    </div>
+
+    <!-- Navbar -->
+    <nav class="bg-white/95 backdrop-blur-lg shadow-lg sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16 sm:h-20">
+                <div class="flex items-center space-x-2 sm:space-x-4 flex-1 min-w-0">
+                    <div class="flex-shrink-0 p-1 sm:p-2">
+                        <img class="h-8 sm:h-10 lg:h-12 w-auto max-w-[120px] sm:max-w-[200px] object-contain" src="image/MJU_LOGO.png" alt="Maejo University Logo">
+                    </div>
+                    <div class="flex flex-col min-w-0 flex-1">
+                        <span class="text-sm sm:text-lg lg:text-xl font-bold text-gray-800 truncate">ระบบจัดการของที่ระลึก 30 ปี</span>
+                        <span class="text-xs sm:text-sm text-gray-600 truncate">สาขาวิชาวิทยาการคอมพิวเตอร์</span>
+                    </div>
+                </div>
+                <div class="flex items-center space-x-4">
+                    <a href="customer.html" class="bg-blue-600 hover:bg-blue-700 text-white px-4 py-2 rounded-lg font-semibold transition-all duration-300">
+                        หน้าลูกค้า
+                    </a>
+                    <span class="bg-mju-green-600 text-white px-4 py-2 rounded-lg font-semibold">
+                        ผู้ดูแลระบบ
+                    </span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
+        <!-- Header -->
+        <div class="text-center mb-8">
+            <h1 class="text-3xl sm:text-4xl font-bold text-white mb-4">
+                ระบบจัดการสินค้าของที่ระลึก
+            </h1>
+            <p class="text-white/80 text-lg">
+                30 ปี สาขาวิชาวิทยาการคอมพิวเตอร์ มหาวิทยาลัยแม่โจ้
+            </p>
+        </div>
+
+        <!-- Product Management Forms -->
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+            <!-- T-Shirt Management -->
+            <div class="bg-white/95 backdrop-blur-lg rounded-2xl p-6 shadow-xl">
+                <h2 class="text-2xl font-bold text-gray-800 mb-6 flex items-center">
+                    <svg class="w-6 h-6 mr-2 text-mju-green-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 7h.01M7 3h5c.512 0 1.024.195 1.414.586l7 7a2 2 0 010 2.828l-7 7a2 2 0 01-2.828 0l-7-7A1.994 1.994 0 013 12V7a2 2 0 012-2z"></path>
+                    </svg>
+                    จัดการเสื้อ
+                </h2>
+                <form class="space-y-4">
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 mb-2">สี</label>
+                            <select class="w-full px-3 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-mju-green-500 focus:border-transparent">
+                                <option>เลือกสี</option>
+                                <option>ขาว</option>
+                                <option>ดำ</option>
+                                <option>เขียว</option>
+                                <option>น้ำเงิน</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 mb-2">ขนาด</label>
+                            <select class="w-full px-3 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-mju-green-500 focus:border-transparent">
+                                <option>เลือกขนาด</option>
+                                <option>S</option>
+                                <option>M</option>
+                                <option>L</option>
+                                <option>XL</option>
+                                <option>XXL</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div>
+                        <label class="block text-sm font-medium text-gray-700 mb-2">รูปภาพ</label>
+                        <input type="file" accept="image/*" class="w-full px-3 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-mju-green-500 focus:border-transparent">
+                    </div>
+                    <div>
+                        <label class="block text-sm font-medium text-gray-700 mb-2">ราคา (บาท)</label>
+                        <input type="number" placeholder="0.00" class="w-full px-3 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-mju-green-500 focus:border-transparent">
+                    </div>
+                    <div>
+                        <label class="block text-sm font-medium text-gray-700 mb-2">จำนวนในสต็อก</label>
+                        <input type="number" placeholder="0" class="w-full px-3 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-mju-green-500 focus:border-transparent">
+                    </div>
+                    <button type="submit" class="w-full bg-mju-green-500 hover:bg-mju-green-600 text-white py-2 px-4 rounded-lg font-semibold transition-colors">
+                        เพิ่มเสื้อ
+                    </button>
+                </form>
+            </div>
+
+            <!-- Other Products Management -->
+            <div class="bg-white/95 backdrop-blur-lg rounded-2xl p-6 shadow-xl">
+                <h2 class="text-2xl font-bold text-gray-800 mb-6 flex items-center">
+                    <svg class="w-6 h-6 mr-2 text-mju-green-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20 7l-8-4-8 4m16 0l-8 4m8-4v10l-8 4m0-10L4 7m8 4v10M4 7v10l8 4"></path>
+                    </svg>
+                    จัดการสินค้าอื่นๆ
+                </h2>
+                <form class="space-y-4">
+                    <div>
+                        <label class="block text-sm font-medium text-gray-700 mb-2">ประเภทสินค้า</label>
+                        <select class="w-full px-3 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-mju-green-500 focus:border-transparent">
+                            <option>เลือกประเภทสินค้า</option>
+                            <option>กระเป๋า</option>
+                            <option>แก้ว</option>
+                            <option>หมวก</option>
+                            <option>ร่ม</option>
+                            <option>เข็มกลัด</option>
+                            <option>สมุด</option>
+                            <option>ปากกา</option>
+                        </select>
+                    </div>
+                    <div>
+                        <label class="block text-sm font-medium text-gray-700 mb-2">ชื่อสินค้า</label>
+                        <input type="text" placeholder="ระบุชื่อสินค้า" class="w-full px-3 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-mju-green-500 focus:border-transparent">
+                    </div>
+                    <div>
+                        <label class="block text-sm font-medium text-gray-700 mb-2">รายละเอียด</label>
+                        <textarea rows="3" placeholder="รายละเอียดสินค้า" class="w-full px-3 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-mju-green-500 focus:border-transparent"></textarea>
+                    </div>
+                    <div>
+                        <label class="block text-sm font-medium text-gray-700 mb-2">รูปภาพ</label>
+                        <input type="file" accept="image/*" class="w-full px-3 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-mju-green-500 focus:border-transparent">
+                    </div>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 mb-2">ราคา (บาท)</label>
+                            <input type="number" placeholder="0.00" class="w-full px-3 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-mju-green-500 focus:border-transparent">
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 mb-2">จำนวนในสต็อก</label>
+                            <input type="number" placeholder="0" class="w-full px-3 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-mju-green-500 focus:border-transparent">
+                        </div>
+                    </div>
+                    <button type="submit" class="w-full bg-mju-green-500 hover:bg-mju-green-600 text-white py-2 px-4 rounded-lg font-semibold transition-colors">
+                        เพิ่มสินค้า
+                    </button>
+                </form>
+            </div>
+        </div>
+
+        <!-- Current Stock Display -->
+        <div class="mt-8 bg-white/95 backdrop-blur-lg rounded-2xl p-6 shadow-xl">
+            <h2 class="text-2xl font-bold text-gray-800 mb-6 flex items-center">
+                <svg class="w-6 h-6 mr-2 text-mju-green-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5H7a2 2 0 00-2 2v10a2 2 0 002 2h8a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2"></path>
+                </svg>
+                สินค้าในสต็อกปัจจุบัน
+            </h2>
+            <div class="overflow-x-auto">
+                <table class="w-full table-auto">
+                    <thead>
+                        <tr class="bg-gray-50">
+                            <th class="px-4 py-3 text-left text-sm font-semibold text-gray-700">รูปภาพ</th>
+                            <th class="px-4 py-3 text-left text-sm font-semibold text-gray-700">ชื่อสินค้า</th>
+                            <th class="px-4 py-3 text-left text-sm font-semibold text-gray-700">ประเภท</th>
+                            <th class="px-4 py-3 text-left text-sm font-semibold text-gray-700">ราคา</th>
+                            <th class="px-4 py-3 text-left text-sm font-semibold text-gray-700">สต็อก</th>
+                            <th class="px-4 py-3 text-left text-sm font-semibold text-gray-700">จัดการ</th>
+                        </tr>
+                    </thead>
+                    <tbody class="divide-y divide-gray-200">
+                        <tr>
+                            <td class="px-4 py-3">
+                                <img src="image/เสื้อ30cs.jpg" alt="เสื้อ CS 30 ปี" class="w-12 h-12 object-cover rounded-lg">
+                            </td>
+                            <td class="px-4 py-3 text-sm text-gray-900">เสื้อ CS 30 ปี (กรม/M)</td>
+                            <td class="px-4 py-3 text-sm text-gray-600">เสื้อ</td>
+                            <td class="px-4 py-3 text-sm text-gray-900">320 บาท</td>
+                            <td class="px-4 py-3 text-sm text-gray-900">100 ชิ้น</td>
+                            <td class="px-4 py-3">
+                                <div class="flex space-x-2">
+                                    <button class="text-blue-600 hover:text-blue-800 text-sm">แก้ไข</button>
+                                    <button class="text-red-600 hover:text-red-800 text-sm">ลบ</button>
+                                </div>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td class="px-4 py-3">
+                                <img src="image/เสื้อ30cs.jpg" alt="เสื้อ CS 30 ปี" class="w-12 h-12 object-cover rounded-lg">
+                            </td>
+                            <td class="px-4 py-3 text-sm text-gray-900">เสื้อ CS 30 ปี (ขาว/M)</td>
+                            <td class="px-4 py-3 text-sm text-gray-600">เสื้อ</td>
+                            <td class="px-4 py-3 text-sm text-gray-900">320 บาท</td>
+                            <td class="px-4 py-3 text-sm text-gray-900">100 ชิ้น</td>
+                            <td class="px-4 py-3">
+                                <div class="flex space-x-2">
+                                    <button class="text-blue-600 hover:text-blue-800 text-sm">แก้ไข</button>
+                                    <button class="text-red-600 hover:text-red-800 text-sm">ลบ</button>
+                                </div>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td class="px-4 py-3">
+                                <img src="image/แก้ว.jpg" alt="แก้วใสพิมพ์ลาย" class="w-12 h-12 object-cover rounded-lg">
+                            </td>
+                            <td class="px-4 py-3 text-sm text-gray-900">แก้วใสพิมพ์ลาย MJU</td>
+                            <td class="px-4 py-3 text-sm text-gray-600">แก้ว</td>
+                            <td class="px-4 py-3 text-sm text-gray-900">190 บาท</td>
+                            <td class="px-4 py-3 text-sm text-gray-900">100 แพ็ค</td>
+                            <td class="px-4 py-3">
+                                <div class="flex space-x-2">
+                                    <button class="text-blue-600 hover:text-blue-800 text-sm">แก้ไข</button>
+                                    <button class="text-red-600 hover:text-red-800 text-sm">ลบ</button>
+                                </div>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td class="px-4 py-3">
+                                <img src="image/ถุงผ้า.jpg" alt="ถุงผ้า" class="w-12 h-12 object-cover rounded-lg">
+                            </td>
+                            <td class="px-4 py-3 text-sm text-gray-900">ถุงผ้า"เรากสินกรรม"</td>
+                            <td class="px-4 py-3 text-sm text-gray-600">ถุงผ้า</td>
+                            <td class="px-4 py-3 text-sm text-gray-900">100 บาท</td>
+                            <td class="px-4 py-3 text-sm text-gray-900">40</td>
+                            <td class="px-4 py-3">
+                                <div class="flex space-x-2">
+                                    <button class="text-blue-600 hover:text-blue-800 text-sm">แก้ไข</button>
+                                    <button class="text-red-600 hover:text-red-800 text-sm">ลบ</button>
+                                </div>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td class="px-4 py-3">
+                                <img src="image/หมวก.jpg" alt="หมวก" class="w-12 h-12 object-cover rounded-lg">
+                            </td>
+                            <td class="px-4 py-3 text-sm text-gray-900">หมวกแก๊ป 90 ปีแม่โจ้</td>
+                            <td class="px-4 py-3 text-sm text-gray-600">หมวก</td>
+                            <td class="px-4 py-3 text-sm text-gray-900">230 บาท</td>
+                            <td class="px-4 py-3 text-sm text-gray-900">40</td>
+                            <td class="px-4 py-3">
+                                <div class="flex space-x-2">
+                                    <button class="text-blue-600 hover:text-blue-800 text-sm">แก้ไข</button>
+                                    <button class="text-red-600 hover:text-red-800 text-sm">ลบ</button>
+                                </div>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td class="px-4 py-3">
+                                <img src="image/ร่ม.jpg" alt="ร่ม" class="w-12 h-12 object-cover rounded-lg">
+                            </td>
+                            <td class="px-4 py-3 text-sm text-gray-900">ร่ม 90 ปีแม่โจ้</td>
+                            <td class="px-4 py-3 text-sm text-gray-600">ร่ม</td>
+                            <td class="px-4 py-3 text-sm text-gray-900">250 บาท</td>
+                            <td class="px-4 py-3 text-sm text-gray-900">100 ชิ้น</td>
+                            <td class="px-4 py-3">
+                                <div class="flex space-x-2">
+                                    <button class="text-blue-600 hover:text-blue-800 text-sm">แก้ไข</button>
+                                    <button class="text-red-600 hover:text-red-800 text-sm">ลบ</button>
+                                </div>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td class="px-4 py-3">
+                                <img src="image/เข็มกลัด.jpg" alt="เข็มกลัด" class="w-12 h-12 object-cover rounded-lg">
+                            </td>
+                            <td class="px-4 py-3 text-sm text-gray-900">เข็มกลัด MJU</td>
+                            <td class="px-4 py-3 text-sm text-gray-600">เข็มกลัด</td>
+                            <td class="px-4 py-3 text-sm text-gray-900">149 บาท</td>
+                            <td class="px-4 py-3 text-sm text-gray-900">1000 ชิ้น</td>
+                            <td class="px-4 py-3">
+                                <div class="flex space-x-2">
+                                    <button class="text-blue-600 hover:text-blue-800 text-sm">แก้ไข</button>
+                                    <button class="text-red-600 hover:text-red-800 text-sm">ลบ</button>
+                                </div>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td class="px-4 py-3">
+                                <img src="image/เสื้อโปโล.jpg" alt="เสื้อโปโล" class="w-12 h-12 object-cover rounded-lg">
+                            </td>
+                            <td class="px-4 py-3 text-sm text-gray-900">เสื้อโปโล MJU</td>
+                            <td class="px-4 py-3 text-sm text-gray-600">เสื้อ</td>
+                            <td class="px-4 py-3 text-sm text-gray-900">350 บาท</td>
+                            <td class="px-4 py-3 text-sm text-gray-900">100 ชิ้น</td>
+                            <td class="px-4 py-3">
+                                <div class="flex space-x-2">
+                                    <button class="text-blue-600 hover:text-blue-800 text-sm">แก้ไข</button>
+                                    <button class="text-red-600 hover:text-red-800 text-sm">ลบ</button>
+                                </div>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-black/20 backdrop-blur-lg border-t border-white/10 mt-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 sm:py-8 lg:py-12">
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 sm:gap-8">
+                <!-- University Address -->
+                <div class="text-white/90">
+                    <h3 class="text-base sm:text-lg font-semibold mb-3 sm:mb-4">ที่อยู่ติดต่อ</h3>
+                    <div class="space-y-1 sm:space-y-2 text-sm">
+                        <p class="font-semibold">มหาวิทยาลัยแม่โจ้</p>
+                        <p>63 หมู่ 4 ตำบลหนองหาร</p>
+                        <p>อำเภอสันทราย</p>
+                        <p>จังหวัดเชียงใหม่ 50290</p>
+                    </div>
+                </div>
+
+                <!-- Contact Info -->
+                <div class="text-white/90">
+                    <h3 class="text-base sm:text-lg font-semibold mb-3 sm:mb-4">ติดต่อเรา</h3>
+                    <div class="space-y-2 sm:space-y-3 text-sm">
+                        <p class="font-semibold">กองบริหารงานทรัพย์สินและกิจการพิเศษ</p>
+                        <p>อาคารอิงคศรีกสิการ ชั้น 1</p>
+                        <p><strong>เปิดบริการ:</strong> จันทร์-ศุกร์ 08:30-16:30 น.</p>
+                        <div class="flex items-center space-x-2">
+                            <svg class="w-4 h-4 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"></path>
+                            </svg>
+                            <span>โทรศัพท์: 053-873000</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Help & Support -->
+                <div class="text-white/90">
+                    <h3 class="text-base sm:text-lg font-semibold mb-3 sm:mb-4">ช่วยเหลือ</h3>
+                    <div class="space-y-2 sm:space-y-3 text-sm">
+                        <p>ติดต่อสอบถาม</p>
+                        <p>ปัญหาการสั่งซื้อ</p>
+                        <div class="flex items-center space-x-2">
+                            <svg class="w-4 h-4 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 4.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path>
+                            </svg>
+                            <span>cs@mju.ac.th</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Social Media -->
+                <div class="text-white/90">
+                    <h3 class="text-base sm:text-lg font-semibold mb-3 sm:mb-4">ช่องทางการติดตาม</h3>
+                    <div class="flex space-x-4">
+                        <a href="#" class="flex items-center justify-center w-10 h-10 bg-blue-600 rounded-full hover:bg-blue-700 transition-colors">
+                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/>
+                            </svg>
+                        </a>
+                        <a href="#" class="flex items-center justify-center w-10 h-10 bg-green-500 rounded-full hover:bg-green-600 transition-colors">
+                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M19.365 9.863c.349 0 .63.285.63.631 0 .345-.281.63-.63.63H17.61v1.125h1.755c.349 0 .63.283.63.63 0 .344-.281.629-.63.629h-2.386c-.345 0-.627-.285-.627-.629V8.108c0-.345.282-.63.63-.63h2.386c.346 0 .627.285.627.63 0 .349-.281.63-.63.63H17.61v1.125h1.755zm-3.855 3.016c0 .27-.174.51-.432.596-.064.021-.133.031-.199.031-.211 0-.391-.09-.51-.25l-2.443-3.317v2.94c0 .344-.279.629-.631.629-.346 0-.626-.285-.626-.629V8.108c0-.27.173-.51.43-.595.06-.023.136-.033.194-.033.195 0 .375.104.495.254l2.462 3.33V8.108c0-.345.282-.63.63-.63.345 0 .63.285.63.63v4.771z"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="border-t border-white/10 mt-6 sm:mt-8 pt-6 sm:pt-8 text-center text-white/70 text-xs sm:text-sm">
+                <p>Copyright © 2025 Computer Science MJU | ระบบขายของที่ระลึก 30 ปี สาขาวิชาวิทยาการคอมพิวเตอร์</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Form submission handlers
+        document.querySelectorAll('form').forEach(form => {
+            form.addEventListener('submit', function(e) {
+                e.preventDefault();
+                alert('บันทึกข้อมูลเรียบร้อยแล้ว!');
+            });
+        });
+
+        // Edit and delete handlers
+        document.querySelectorAll('button').forEach(button => {
+            if (button.textContent === 'แก้ไข') {
+                button.addEventListener('click', function() {
+                    alert('เปิดหน้าแก้ไขสินค้า');
+                });
+            } else if (button.textContent === 'ลบ') {
+                button.addEventListener('click', function() {
+                    if (confirm('คุณต้องการลบสินค้านี้หรือไม่?')) {
+                        alert('ลบสินค้าเรียบร้อยแล้ว');
+                    }
+                });
+            }
+        });
+    </script>
+</body>
+</html>
